@@ -1,0 +1,801 @@
+age,region,signup_channel,role,months_active,campaigns_participated,volunteer_hours,donation_count,avg_donation_amount,total_donation_amount,email_open_rate,last_activity_days_ago,churned
+20,Lucknow,Facebook,Donor+Volunteer,32,3,10,2,1226.79,2177.06,0.808,14,0
+44,Other,Instagram,Volunteer,10,9,16,1,1033.18,1043.25,0.341,55,0
+22,Mumbai,Campus Drive,Volunteer,10,3,17,0,833.77,0.0,0.825,41,0
+42,Delhi NCR,Facebook,Volunteer,8,2,14,1,125.1,105.64,0.367,84,1
+43,Kanpur,Instagram,Volunteer,20,3,14,0,293.63,0.0,0.463,15,1
+39,Kanpur,WhatsApp,Donor,32,2,0,4,540.42,1887.56,0.375,109,1
+43,Kanpur,Referral,Donor+Volunteer,14,5,10,8,716.95,6442.5,0.499,61,1
+21,Bengaluru,Website,Donor+Volunteer,28,4,15,4,2016.7,8428.2,0.275,22,0
+41,Mumbai,WhatsApp,Volunteer,24,3,16,0,702.51,0.0,0.573,4,0
+19,Mumbai,Instagram,Donor,15,5,0,7,1184.57,8203.61,0.657,13,0
+17,Kanpur,WhatsApp,Volunteer,22,3,11,1,631.15,677.07,0.333,141,1
+20,Other,Referral,Donor,30,1,1,5,1115.82,5877.81,0.762,16,1
+41,Bengaluru,Instagram,Donor,4,3,0,8,670.47,5207.67,0.46,18,0
+36,Kanpur,WhatsApp,Donor,13,7,1,4,249.26,1156.31,0.482,9,0
+18,Kanpur,Website,Volunteer,23,3,7,0,1012.63,0.0,0.728,73,1
+42,Kanpur,Website,Donor+Volunteer,8,2,11,1,938.13,940.33,0.659,14,1
+21,Lucknow,Facebook,Volunteer,18,5,12,1,167.09,137.83,0.562,18,0
+19,Delhi NCR,WhatsApp,Volunteer,12,2,8,0,631.15,0.0,0.156,24,1
+44,Delhi NCR,Campus Drive,Volunteer,31,4,16,1,626.28,545.39,0.598,25,0
+25,Lucknow,WhatsApp,Donor,14,1,1,3,398.08,1207.78,0.116,23,1
+36,Mumbai,Instagram,Donor,34,3,0,5,235.19,1318.74,0.253,31,1
+22,Kanpur,Instagram,Donor+Volunteer,18,8,8,4,793.59,2813.06,0.202,75,1
+34,Lucknow,WhatsApp,Donor,34,3,2,3,1885.23,5717.62,0.648,76,0
+22,Lucknow,Referral,Donor+Volunteer,11,5,13,1,1082.64,970.34,0.403,72,0
+35,Delhi NCR,Website,Volunteer,12,6,15,0,143.66,0.0,0.648,4,0
+44,Bengaluru,Instagram,Volunteer,15,5,14,1,1785.16,1831.1,0.246,72,0
+28,Kanpur,Website,Volunteer,31,4,14,0,1609.74,0.0,0.412,5,1
+41,Delhi NCR,Instagram,Volunteer,29,3,11,1,420.44,486.8,0.265,5,1
+27,Delhi NCR,Facebook,Donor+Volunteer,26,4,15,7,155.08,1150.14,0.767,132,0
+18,Kanpur,Campus Drive,Donor+Volunteer,18,0,8,5,435.3,2372.73,0.312,77,1
+31,Mumbai,Instagram,Volunteer,32,8,6,2,462.86,943.95,0.338,36,0
+28,Kanpur,Website,Donor,22,2,0,1,168.95,161.14,0.727,93,0
+28,Kanpur,Facebook,Volunteer,17,4,13,0,783.99,0.0,0.561,204,1
+25,Other,Instagram,Donor+Volunteer,23,0,11,2,329.85,767.44,0.541,42,1
+37,Other,Referral,Donor,24,1,0,7,206.8,1399.35,0.326,42,1
+40,Bengaluru,Campus Drive,Volunteer,8,7,14,0,530.42,0.0,0.614,63,1
+18,Lucknow,Instagram,Volunteer,6,4,10,0,1848.22,0.0,0.394,11,1
+38,Kanpur,Facebook,Volunteer,5,5,12,0,1239.85,0.0,0.587,8,0
+19,Mumbai,Referral,Donor,29,1,0,6,908.41,4520.74,0.705,64,1
+28,Delhi NCR,WhatsApp,Volunteer,28,5,18,0,422.53,0.0,0.606,19,0
+44,Kanpur,Facebook,Donor+Volunteer,11,1,13,2,170.53,340.28,0.856,6,1
+42,Delhi NCR,Facebook,Donor,1,2,0,5,239.89,1241.88,0.65,17,0
+32,Kanpur,Referral,Donor,19,1,1,5,1187.55,5611.93,0.497,19,0
+37,Other,Facebook,Donor+Volunteer,9,4,8,7,327.19,2393.95,0.87,151,0
+44,Lucknow,Referral,Donor,27,3,0,3,732.23,2529.02,0.13,53,1
+40,Mumbai,Instagram,Donor+Volunteer,34,1,10,2,916.31,2166.5,0.448,34,1
+42,Lucknow,Referral,Volunteer,4,3,7,1,134.1,138.58,0.577,156,1
+17,Delhi NCR,Referral,Donor,18,2,0,7,655.21,3747.31,0.634,105,0
+37,Delhi NCR,Campus Drive,Donor+Volunteer,15,2,5,4,860.28,4087.0,0.049,32,1
+19,Kanpur,Referral,Volunteer,13,1,11,1,2179.56,2359.04,0.389,106,1
+36,Other,Referral,Volunteer,19,3,12,2,722.11,1349.46,0.598,23,0
+18,Bengaluru,WhatsApp,Donor,6,2,0,6,1147.06,5911.0,0.592,11,0
+25,Other,Instagram,Volunteer,12,3,11,0,430.11,0.0,0.757,11,1
+35,Bengaluru,Campus Drive,Donor,17,3,1,5,1355.01,5874.63,0.435,48,0
+31,Delhi NCR,WhatsApp,Donor,23,5,0,3,193.21,474.27,0.823,31,1
+34,Other,Website,Donor+Volunteer,26,6,6,6,939.06,6540.71,0.446,48,0
+42,Kanpur,Instagram,Donor,29,3,0,4,748.43,3042.54,0.722,52,0
+27,Kanpur,Instagram,Volunteer,33,5,17,0,1526.89,0.0,0.328,1,1
+41,Kanpur,Website,Donor,27,2,0,7,918.99,7277.21,0.903,2,0
+39,Lucknow,Referral,Donor+Volunteer,25,2,14,1,551.47,615.78,0.469,34,0
+32,Lucknow,WhatsApp,Donor,10,4,2,2,1350.86,3115.2,0.789,9,0
+38,Lucknow,Facebook,Donor+Volunteer,23,3,11,5,908.79,5393.22,0.52,45,0
+33,Bengaluru,Campus Drive,Volunteer,21,2,12,1,267.8,261.27,0.858,36,1
+21,Lucknow,Facebook,Donor,21,1,1,5,581.35,3430.36,0.28,39,1
+28,Lucknow,Website,Donor,13,5,0,4,237.07,1032.98,0.686,16,0
+27,Delhi NCR,Instagram,Donor,33,3,0,0,856.22,0.0,0.891,45,1
+31,Kanpur,Instagram,Volunteer,24,4,10,1,928.56,996.08,0.551,79,1
+43,Bengaluru,Campus Drive,Donor,11,1,1,3,1960.32,6320.19,0.611,281,1
+19,Kanpur,Instagram,Donor+Volunteer,17,3,9,1,571.42,664.19,0.442,82,1
+17,Other,Instagram,Volunteer,4,4,8,0,499.03,0.0,0.109,36,1
+36,Bengaluru,Campus Drive,Donor,25,2,0,5,148.51,767.77,0.143,9,0
+32,Kanpur,WhatsApp,Volunteer,30,2,13,0,571.05,0.0,0.736,51,0
+18,Kanpur,WhatsApp,Volunteer,9,2,23,0,521.11,0.0,0.45,124,1
+18,Bengaluru,Campus Drive,Donor,21,4,0,3,710.64,1758.62,0.31,10,1
+19,Mumbai,Website,Donor,20,5,0,4,508.9,2053.41,0.99,13,0
+24,Mumbai,Instagram,Donor,19,2,1,4,509.72,2297.78,0.174,7,1
+40,Bengaluru,Instagram,Volunteer,19,2,11,0,709.03,0.0,0.396,60,1
+44,Kanpur,Website,Volunteer,12,4,4,0,606.29,0.0,0.045,23,1
+31,Lucknow,WhatsApp,Volunteer,17,0,11,0,501.82,0.0,0.224,2,0
+23,Kanpur,Referral,Donor+Volunteer,28,3,17,3,497.55,1266.18,0.893,93,0
+22,Bengaluru,Referral,Donor+Volunteer,35,0,16,5,2361.8,11860.94,0.43,36,1
+25,Mumbai,Referral,Volunteer,18,2,11,2,485.92,808.24,0.731,18,0
+36,Lucknow,WhatsApp,Donor+Volunteer,14,2,11,8,547.0,4528.91,0.717,18,0
+44,Kanpur,WhatsApp,Donor,35,1,1,3,116.1,283.01,0.344,15,1
+17,Lucknow,Website,Donor,7,4,0,4,1358.49,4579.12,0.165,27,0
+24,Lucknow,Instagram,Donor,13,5,1,3,47.35,144.89,0.451,18,0
+39,Mumbai,Website,Donor,18,1,0,4,278.69,1155.52,0.666,35,1
+39,Mumbai,Website,Volunteer,13,4,17,0,988.39,0.0,0.628,66,0
+19,Bengaluru,WhatsApp,Donor+Volunteer,31,0,9,5,101.11,520.39,0.925,50,0
+20,Delhi NCR,Referral,Donor,2,6,1,3,370.18,1260.91,0.927,15,0
+42,Kanpur,Facebook,Donor,16,5,0,2,639.56,1392.87,0.7,33,0
+41,Mumbai,Instagram,Volunteer,9,1,12,0,599.36,0.0,0.436,82,1
+31,Bengaluru,WhatsApp,Donor+Volunteer,9,5,11,6,360.51,2243.07,0.302,3,0
+22,Delhi NCR,Referral,Donor,11,1,0,1,1151.47,1230.81,0.877,3,1
+31,Bengaluru,Facebook,Volunteer,22,4,9,1,1202.12,979.6,0.366,36,1
+37,Delhi NCR,Facebook,Donor,33,2,0,6,1009.44,6917.53,0.658,45,0
+19,Delhi NCR,WhatsApp,Donor,23,1,2,5,441.4,2565.65,0.728,10,1
+41,Delhi NCR,Campus Drive,Donor+Volunteer,34,3,14,3,738.25,2525.22,0.316,61,0
+37,Kanpur,Instagram,Donor+Volunteer,9,3,16,3,398.05,1349.21,0.622,46,0
+37,Kanpur,Facebook,Donor,24,6,0,4,2887.02,12679.63,0.411,115,0
+30,Kanpur,WhatsApp,Donor+Volunteer,8,0,10,3,834.64,2637.56,0.348,8,0
+36,Mumbai,WhatsApp,Volunteer,7,3,7,0,443.6,0.0,0.297,62,1
+30,Lucknow,Referral,Donor+Volunteer,18,5,13,1,2541.54,2853.03,0.575,3,0
+20,Delhi NCR,Campus Drive,Volunteer,3,1,12,1,490.77,522.67,0.321,37,1
+28,Other,Instagram,Volunteer,28,3,8,1,810.84,754.97,0.358,36,0
+33,Kanpur,Website,Volunteer,6,4,8,1,1164.8,1107.01,0.364,22,0
+23,Delhi NCR,Referral,Volunteer,21,2,12,1,412.8,478.36,0.458,83,1
+25,Bengaluru,Facebook,Donor,28,3,0,6,387.38,1875.34,0.864,0,0
+19,Kanpur,Facebook,Donor,1,7,0,5,1315.32,7099.63,0.346,33,0
+44,Kanpur,Referral,Donor,21,1,2,3,1164.0,4127.23,0.474,11,1
+29,Lucknow,WhatsApp,Volunteer,35,3,13,0,1161.45,0.0,0.818,61,0
+31,Kanpur,Facebook,Donor,13,3,1,2,933.27,2235.3,0.358,1,1
+34,Other,Campus Drive,Volunteer,10,1,14,1,2345.77,2521.74,0.277,80,1
+35,Bengaluru,Instagram,Donor+Volunteer,10,1,9,5,689.6,2805.79,0.44,81,1
+17,Mumbai,Campus Drive,Donor,13,2,1,3,324.96,1102.4,0.595,80,1
+22,Bengaluru,Facebook,Volunteer,24,2,11,0,218.96,0.0,0.357,7,1
+43,Bengaluru,Website,Volunteer,2,6,16,1,479.75,469.4,0.645,44,0
+43,Kanpur,Instagram,Donor+Volunteer,22,1,9,7,7.8,50.5,0.649,0,1
+39,Bengaluru,Instagram,Donor,17,3,0,6,1668.01,9081.53,0.579,84,0
+43,Delhi NCR,Referral,Volunteer,14,3,9,1,893.18,868.67,0.075,57,1
+43,Bengaluru,Referral,Donor+Volunteer,10,4,11,3,322.35,920.15,0.462,34,0
+18,Bengaluru,Website,Donor+Volunteer,35,2,7,2,1382.53,2912.54,0.832,59,0
+40,Lucknow,WhatsApp,Volunteer,25,3,14,0,218.5,0.0,0.514,4,0
+30,Kanpur,Instagram,Volunteer,3,4,18,0,274.97,0.0,0.293,33,0
+22,Kanpur,Website,Volunteer,17,2,10,1,707.7,626.66,0.165,15,1
+30,Delhi NCR,Referral,Donor+Volunteer,12,3,9,2,1824.18,3891.92,0.417,161,1
+20,Bengaluru,Referral,Volunteer,24,2,11,0,885.93,0.0,0.439,87,1
+37,Bengaluru,Instagram,Donor,29,4,0,1,281.91,327.14,0.251,59,1
+24,Kanpur,Campus Drive,Donor+Volunteer,25,1,15,3,329.07,796.06,0.37,122,1
+19,Delhi NCR,Facebook,Volunteer,26,3,13,0,777.36,0.0,0.448,19,1
+35,Delhi NCR,Referral,Volunteer,1,5,17,0,171.29,0.0,0.423,104,1
+30,Kanpur,WhatsApp,Donor,20,2,1,2,188.86,396.05,0.605,17,0
+43,Kanpur,WhatsApp,Volunteer,28,4,11,0,530.27,0.0,0.172,59,0
+36,Lucknow,Referral,Donor,16,2,1,3,1056.69,3084.62,0.163,60,1
+33,Other,Campus Drive,Volunteer,17,1,15,1,1112.34,991.01,0.536,0,0
+41,Lucknow,Campus Drive,Donor,28,3,1,7,707.42,4465.11,0.791,20,1
+24,Delhi NCR,Website,Volunteer,12,4,7,0,1239.39,0.0,0.789,0,0
+40,Mumbai,WhatsApp,Donor+Volunteer,27,7,7,0,1999.44,0.0,0.491,262,1
+30,Lucknow,Website,Donor,30,4,2,3,431.6,1421.06,0.452,5,0
+42,Other,WhatsApp,Donor+Volunteer,34,6,9,6,163.02,1013.72,0.546,35,0
+22,Other,Facebook,Volunteer,6,4,14,0,478.16,0.0,0.67,70,0
+39,Lucknow,Facebook,Donor+Volunteer,7,1,7,2,287.47,558.22,0.44,10,1
+38,Delhi NCR,Instagram,Donor+Volunteer,32,1,7,2,927.96,2206.84,0.879,29,1
+32,Lucknow,Website,Volunteer,32,7,14,0,223.82,0.0,0.451,42,0
+41,Lucknow,Referral,Volunteer,25,4,11,1,616.01,555.39,0.153,7,1
+35,Kanpur,Website,Donor+Volunteer,33,3,9,2,287.67,513.22,0.533,67,1
+30,Mumbai,Referral,Volunteer,7,3,12,0,511.32,0.0,0.682,16,0
+35,Delhi NCR,Campus Drive,Donor,12,3,0,4,645.38,2605.09,0.648,10,1
+19,Kanpur,Website,Volunteer,16,3,13,1,1034.19,830.54,0.364,36,0
+26,Lucknow,Campus Drive,Donor+Volunteer,16,1,11,6,648.55,4405.05,0.878,23,0
+35,Other,Facebook,Donor+Volunteer,13,1,9,3,398.12,1291.88,0.765,113,1
+25,Kanpur,Facebook,Donor+Volunteer,7,3,13,3,1161.65,3710.54,0.254,95,1
+44,Kanpur,Instagram,Volunteer,9,0,12,0,676.53,0.0,0.179,29,0
+36,Delhi NCR,Website,Donor+Volunteer,32,3,8,5,432.09,2041.24,0.42,20,0
+29,Other,Campus Drive,Donor,11,3,2,2,1053.51,2473.96,0.071,17,1
+23,Kanpur,Referral,Volunteer,8,0,14,0,782.66,0.0,0.866,14,1
+30,Mumbai,Facebook,Donor,33,2,1,3,990.63,2716.95,0.517,35,0
+25,Bengaluru,Facebook,Donor,23,1,0,3,1460.85,3781.37,0.168,73,1
+43,Kanpur,Referral,Donor,25,2,0,1,237.46,232.62,0.584,16,1
+44,Mumbai,Campus Drive,Donor,8,4,1,4,2898.99,10927.25,0.267,9,0
+39,Lucknow,Campus Drive,Volunteer,22,4,13,0,915.1,0.0,0.683,29,0
+41,Mumbai,Website,Donor,4,1,1,4,225.58,1070.67,0.688,3,0
+44,Mumbai,Website,Volunteer,3,3,15,0,1593.68,0.0,0.605,54,0
+35,Delhi NCR,WhatsApp,Donor,29,3,0,1,361.99,298.6,0.622,32,1
+31,Kanpur,WhatsApp,Donor,29,2,1,2,2023.66,4691.03,0.674,30,1
+36,Bengaluru,Instagram,Donor,34,2,2,4,252.59,823.63,0.439,16,0
+30,Lucknow,Facebook,Donor,34,3,1,8,617.33,5833.06,0.875,105,1
+40,Kanpur,Website,Volunteer,28,2,13,2,1178.42,2511.99,0.705,4,0
+22,Kanpur,Campus Drive,Volunteer,13,3,14,0,1065.39,0.0,0.551,91,1
+37,Delhi NCR,Referral,Volunteer,15,2,9,0,851.34,0.0,0.752,21,1
+20,Mumbai,Campus Drive,Volunteer,23,1,11,0,1342.26,0.0,0.723,95,1
+24,Kanpur,Facebook,Donor,26,0,0,2,455.05,905.81,0.248,58,1
+33,Delhi NCR,WhatsApp,Donor+Volunteer,4,3,21,4,1396.5,5475.67,0.243,4,0
+25,Kanpur,Campus Drive,Volunteer,26,4,10,0,380.57,0.0,0.206,80,1
+17,Mumbai,Instagram,Volunteer,9,4,14,1,1876.01,2219.44,0.27,51,1
+40,Kanpur,Facebook,Donor,5,3,0,3,410.89,1391.73,0.603,1,0
+36,Mumbai,WhatsApp,Donor,32,3,0,5,189.41,1008.26,0.958,6,1
+41,Lucknow,Referral,Donor,20,6,0,3,1078.4,2798.91,0.485,45,0
+30,Other,WhatsApp,Donor,11,4,0,0,753.75,0.0,0.513,48,1
+27,Kanpur,Instagram,Volunteer,15,4,19,0,862.22,0.0,0.657,61,0
+37,Lucknow,Facebook,Volunteer,32,5,8,1,507.33,492.12,0.651,57,1
+19,Kanpur,Referral,Volunteer,28,1,11,1,957.17,1119.81,0.387,48,1
+25,Other,Instagram,Donor+Volunteer,22,4,7,4,1762.99,6112.58,0.395,65,1
+43,Bengaluru,WhatsApp,Donor+Volunteer,17,2,12,1,830.31,753.04,0.559,38,1
+30,Lucknow,Instagram,Volunteer,26,4,10,1,152.73,126.05,0.363,13,0
+25,Mumbai,Facebook,Donor+Volunteer,7,5,14,4,661.03,2956.6,0.409,109,1
+20,Bengaluru,Website,Donor,26,2,1,0,920.57,0.0,0.433,0,0
+43,Delhi NCR,Instagram,Donor,25,4,1,3,1961.15,5447.93,0.785,20,0
+20,Delhi NCR,Instagram,Donor,10,1,0,3,1116.27,2898.48,0.432,58,1
+44,Kanpur,WhatsApp,Volunteer,19,2,14,0,330.67,0.0,0.341,25,1
+24,Kanpur,WhatsApp,Donor+Volunteer,11,4,6,3,637.23,1656.86,0.596,1,0
+18,Bengaluru,Referral,Donor,13,1,0,3,1163.78,3426.1,0.577,3,1
+25,Other,WhatsApp,Donor+Volunteer,8,1,8,5,973.2,4373.91,0.629,47,0
+30,Mumbai,Campus Drive,Donor,4,0,2,9,1018.84,8285.55,0.395,150,1
+38,Lucknow,Facebook,Donor+Volunteer,31,3,10,4,193.05,888.21,0.242,36,1
+25,Lucknow,Facebook,Donor,28,3,0,1,1070.1,1076.58,0.363,31,0
+40,Mumbai,Website,Donor,11,4,0,1,791.58,864.17,0.604,17,1
+39,Bengaluru,Website,Volunteer,1,2,10,3,1103.99,2696.89,0.622,13,0
+32,Bengaluru,Facebook,Donor,24,3,0,2,754.0,1426.67,0.291,0,0
+33,Bengaluru,Website,Donor,31,6,1,3,592.23,1761.89,0.414,14,0
+32,Mumbai,Referral,Donor,26,2,0,1,1421.8,1243.46,0.222,26,1
+28,Kanpur,WhatsApp,Donor+Volunteer,5,2,11,5,935.95,3968.79,0.262,9,0
+19,Kanpur,Facebook,Volunteer,20,2,9,1,227.25,260.91,0.706,4,0
+27,Bengaluru,Website,Donor,11,4,0,10,725.77,8533.41,0.788,56,0
+30,Mumbai,Facebook,Volunteer,33,1,8,0,511.52,0.0,0.124,101,1
+34,Kanpur,Campus Drive,Volunteer,27,4,15,1,457.76,430.11,0.469,124,1
+37,Kanpur,Instagram,Donor,34,3,0,5,961.33,5687.78,0.585,43,0
+37,Mumbai,WhatsApp,Volunteer,15,3,12,0,758.19,0.0,0.779,2,1
+21,Kanpur,Facebook,Donor,32,5,0,3,947.81,3006.8,0.13,60,1
+32,Kanpur,Instagram,Donor,21,3,0,4,1283.81,6105.23,0.605,5,1
+36,Delhi NCR,Website,Volunteer,5,1,17,1,626.5,746.34,0.637,49,0
+21,Mumbai,Instagram,Donor,6,1,1,1,1246.79,1232.44,0.244,68,1
+19,Mumbai,WhatsApp,Volunteer,22,3,7,0,399.48,0.0,0.624,58,0
+28,Kanpur,Facebook,Volunteer,18,5,12,0,1474.35,0.0,0.615,136,1
+17,Mumbai,Campus Drive,Donor,14,4,0,7,431.13,3488.22,0.481,60,0
+37,Kanpur,Website,Volunteer,10,2,13,0,260.11,0.0,0.152,53,1
+25,Lucknow,Facebook,Donor,13,7,2,5,875.98,4568.9,0.821,13,0
+25,Mumbai,WhatsApp,Donor+Volunteer,31,0,15,5,644.78,3567.15,0.815,116,1
+20,Mumbai,Website,Volunteer,30,4,8,0,705.76,0.0,0.18,8,0
+19,Bengaluru,Referral,Donor+Volunteer,3,2,14,5,230.13,1225.13,0.22,105,1
+33,Mumbai,Instagram,Volunteer,30,3,11,0,242.38,0.0,0.558,16,1
+18,Delhi NCR,WhatsApp,Donor,6,1,0,7,500.66,3764.53,0.716,6,0
+40,Kanpur,Referral,Volunteer,29,3,25,1,1098.11,1113.05,0.24,78,0
+17,Lucknow,Facebook,Donor+Volunteer,8,1,13,3,518.53,1391.91,0.403,0,0
+24,Lucknow,Campus Drive,Volunteer,33,3,16,0,247.07,0.0,0.475,80,0
+29,Kanpur,Website,Donor+Volunteer,17,6,15,3,1478.84,4389.38,0.743,13,0
+39,Other,Instagram,Donor+Volunteer,11,3,8,1,238.35,218.79,0.406,97,0
+31,Lucknow,Website,Donor,13,2,1,5,722.96,4051.39,0.625,52,0
+24,Bengaluru,Facebook,Donor,11,1,2,3,1103.03,3569.47,0.613,49,1
+28,Mumbai,Website,Volunteer,31,4,7,1,474.47,557.47,0.407,20,1
+38,Bengaluru,Instagram,Volunteer,28,4,13,0,1101.13,0.0,0.853,2,0
+28,Delhi NCR,Facebook,Donor+Volunteer,6,3,15,3,1838.62,5845.02,0.612,79,0
+30,Delhi NCR,Website,Donor+Volunteer,16,1,11,4,1070.5,3843.93,0.261,8,0
+31,Delhi NCR,Campus Drive,Donor,4,4,0,8,628.24,5837.27,0.748,20,0
+31,Kanpur,WhatsApp,Donor,35,2,0,6,709.01,3572.56,0.492,41,0
+25,Mumbai,Facebook,Donor+Volunteer,26,4,14,2,71.15,151.19,0.514,29,1
+35,Lucknow,WhatsApp,Donor,12,1,0,3,423.82,1419.5,0.104,9,0
+42,Kanpur,Facebook,Donor+Volunteer,11,5,13,6,76.94,434.85,0.614,6,0
+36,Mumbai,Campus Drive,Volunteer,25,3,9,0,310.27,0.0,0.845,5,0
+38,Kanpur,WhatsApp,Volunteer,18,1,9,2,666.95,1521.04,0.4,89,1
+24,Other,Referral,Donor,19,2,1,4,835.67,3068.07,0.389,1,1
+37,Other,Instagram,Volunteer,23,1,10,1,968.56,777.77,0.567,169,1
+35,Other,Referral,Volunteer,18,5,12,0,2233.46,0.0,0.969,9,0
+22,Lucknow,Website,Volunteer,26,1,9,1,167.71,153.04,0.712,5,0
+36,Kanpur,Campus Drive,Donor,6,3,0,7,299.1,2420.29,0.562,38,0
+41,Other,Referral,Volunteer,4,2,10,1,810.65,962.12,0.302,3,1
+35,Delhi NCR,Facebook,Donor+Volunteer,29,3,12,3,1170.91,2909.16,0.287,41,1
+20,Other,Website,Donor,34,2,0,3,381.17,1130.38,0.694,85,1
+39,Other,Website,Donor,17,5,1,6,760.57,4651.64,0.211,2,0
+23,Bengaluru,Referral,Donor,16,4,0,5,852.54,3568.58,0.171,72,1
+44,Lucknow,Referral,Volunteer,2,5,12,0,1963.66,0.0,0.161,22,0
+44,Lucknow,Campus Drive,Volunteer,34,2,13,0,193.26,0.0,0.304,7,0
+20,Bengaluru,Instagram,Volunteer,8,3,11,1,947.51,961.18,0.613,8,0
+38,Lucknow,Referral,Donor,13,2,0,6,1195.94,7638.3,0.37,112,1
+28,Kanpur,Referral,Donor,8,1,1,2,1018.53,2202.86,0.467,5,1
+29,Delhi NCR,WhatsApp,Volunteer,30,3,12,0,1586.99,0.0,0.123,90,0
+19,Other,Facebook,Volunteer,32,1,10,1,248.02,279.07,0.873,35,0
+38,Mumbai,WhatsApp,Donor+Volunteer,30,7,12,3,57.56,185.01,0.881,1,0
+28,Delhi NCR,WhatsApp,Donor,1,6,2,6,1525.49,10577.41,0.415,28,0
+18,Kanpur,Website,Volunteer,17,3,7,2,492.95,965.92,0.516,76,1
+40,Mumbai,Instagram,Volunteer,20,4,11,1,630.0,729.26,0.574,58,0
+18,Other,Facebook,Volunteer,24,1,15,1,693.89,795.41,0.763,30,0
+43,Kanpur,Campus Drive,Volunteer,22,1,15,2,734.52,1432.85,0.689,88,1
+39,Delhi NCR,Campus Drive,Volunteer,29,2,7,1,1281.97,1221.02,0.471,5,0
+25,Bengaluru,Referral,Donor+Volunteer,22,3,11,1,924.49,1084.54,0.397,108,1
+17,Mumbai,Referral,Donor,9,3,2,3,182.49,594.59,0.249,84,1
+24,Mumbai,Campus Drive,Donor,10,1,0,7,620.2,5085.07,0.537,55,1
+39,Mumbai,Referral,Volunteer,28,4,9,1,839.64,939.38,0.417,76,0
+22,Lucknow,Instagram,Volunteer,28,1,11,0,988.45,0.0,0.504,35,1
+22,Lucknow,WhatsApp,Donor,21,3,0,0,589.07,0.0,0.153,50,1
+38,Bengaluru,Referral,Donor,24,3,0,6,420.41,2312.07,0.381,37,0
+41,Bengaluru,Website,Donor,2,1,1,4,1331.91,6326.77,0.31,19,1
+34,Bengaluru,Referral,Donor+Volunteer,8,2,6,6,483.7,2692.57,0.7,37,1
+33,Other,Facebook,Donor,27,4,0,6,1061.17,5331.12,0.562,13,0
+28,Delhi NCR,Instagram,Donor,22,2,2,2,1263.94,2737.75,0.305,26,0
+22,Delhi NCR,Facebook,Donor,27,0,0,5,804.58,4399.45,0.332,14,0
+42,Bengaluru,Facebook,Donor,29,4,1,4,379.53,1387.84,0.579,5,1
+43,Mumbai,Website,Donor,3,0,0,6,928.94,5122.56,0.514,17,1
+24,Mumbai,Instagram,Volunteer,13,2,12,1,538.43,531.73,0.486,85,1
+35,Bengaluru,Instagram,Donor,10,5,0,4,2789.98,9025.2,0.563,21,1
+44,Bengaluru,Instagram,Donor+Volunteer,9,1,9,2,1213.64,2708.19,0.725,62,1
+26,Lucknow,Instagram,Donor,27,5,1,5,1183.12,5482.79,0.394,8,0
+17,Lucknow,Instagram,Volunteer,34,4,11,1,1477.31,1686.36,0.227,24,0
+41,Kanpur,Website,Donor+Volunteer,1,4,13,3,81.94,275.58,0.629,5,0
+29,Delhi NCR,Referral,Volunteer,32,3,8,1,621.59,661.72,0.424,6,1
+33,Kanpur,Facebook,Volunteer,25,6,9,0,1421.59,0.0,0.649,43,1
+19,Delhi NCR,Instagram,Donor,29,2,1,6,420.5,2539.47,0.774,42,1
+24,Delhi NCR,Referral,Donor,7,4,0,5,152.0,743.23,0.477,10,0
+30,Lucknow,Referral,Volunteer,3,2,13,0,745.06,0.0,0.395,28,1
+19,Delhi NCR,Facebook,Donor+Volunteer,20,5,9,5,306.03,1743.23,0.061,89,0
+32,Kanpur,Website,Volunteer,20,3,11,0,341.98,0.0,0.248,8,0
+29,Kanpur,Campus Drive,Volunteer,30,3,9,0,586.98,0.0,0.294,0,1
+36,Bengaluru,Campus Drive,Volunteer,35,3,11,0,222.03,0.0,0.548,47,0
+40,Lucknow,Referral,Volunteer,35,1,14,0,561.43,0.0,0.846,2,1
+33,Kanpur,WhatsApp,Donor,27,3,0,6,814.96,5823.35,0.217,175,1
+29,Delhi NCR,WhatsApp,Volunteer,26,6,15,1,2392.44,2476.43,0.539,42,1
+22,Bengaluru,Facebook,Donor+Volunteer,14,3,7,4,451.88,1814.58,0.423,28,0
+33,Kanpur,Campus Drive,Donor,17,1,2,4,597.15,2410.72,0.244,25,1
+30,Mumbai,Referral,Volunteer,18,3,11,0,1031.67,0.0,0.659,38,0
+33,Kanpur,Website,Donor,29,3,0,6,509.38,3323.65,0.759,4,1
+24,Kanpur,Campus Drive,Volunteer,20,2,9,1,397.74,331.68,0.592,119,1
+27,Delhi NCR,Referral,Donor,27,3,0,3,1433.94,4427.99,0.635,44,1
+36,Delhi NCR,Referral,Volunteer,18,0,10,0,1883.3,0.0,0.558,9,1
+44,Mumbai,Instagram,Donor+Volunteer,4,8,14,5,504.06,2937.85,0.443,37,0
+17,Mumbai,Website,Donor,1,1,0,3,389.13,1179.62,0.75,6,0
+42,Other,Instagram,Volunteer,1,1,20,1,340.02,290.66,0.245,0,1
+23,Delhi NCR,Facebook,Donor+Volunteer,26,3,18,3,1057.64,3265.26,0.3,44,0
+37,Lucknow,Instagram,Donor+Volunteer,20,2,15,3,1584.06,3975.35,0.046,47,0
+37,Bengaluru,Instagram,Donor,23,2,1,4,898.4,3167.82,0.516,39,0
+33,Lucknow,Campus Drive,Donor,10,3,1,1,1084.5,881.09,0.565,9,0
+26,Delhi NCR,WhatsApp,Donor,11,4,0,6,1362.28,8217.14,0.495,41,1
+27,Kanpur,Referral,Donor+Volunteer,5,3,13,6,1917.57,9593.37,0.489,2,0
+38,Kanpur,Website,Donor+Volunteer,1,7,10,5,921.34,4550.3,0.342,42,0
+25,Other,Instagram,Volunteer,17,3,10,0,485.97,0.0,0.353,36,1
+25,Bengaluru,Website,Donor+Volunteer,22,3,23,3,1136.17,3708.13,0.524,47,0
+40,Mumbai,WhatsApp,Volunteer,34,3,15,1,1470.63,1222.04,0.314,101,0
+21,Delhi NCR,WhatsApp,Volunteer,29,5,10,0,547.84,0.0,0.218,85,1
+33,Kanpur,Instagram,Donor,4,5,0,3,77.89,249.9,0.48,177,0
+25,Kanpur,Facebook,Donor+Volunteer,5,4,14,1,475.15,550.17,0.328,168,1
+33,Lucknow,Instagram,Donor,11,4,0,4,220.02,715.65,0.595,66,1
+40,Delhi NCR,Campus Drive,Donor+Volunteer,21,2,16,1,495.06,556.93,0.822,140,1
+37,Mumbai,Referral,Donor+Volunteer,35,6,11,4,630.38,2583.87,0.389,90,0
+35,Mumbai,Facebook,Volunteer,12,3,11,0,963.84,0.0,0.696,58,0
+43,Lucknow,Instagram,Donor,26,2,0,7,1076.45,8915.03,0.153,3,0
+23,Other,Website,Donor,19,6,0,7,521.41,4011.42,0.259,2,0
+39,Mumbai,Facebook,Donor,7,4,3,4,1007.94,4596.4,0.272,81,1
+25,Delhi NCR,Facebook,Donor,7,3,0,3,952.56,2690.79,0.538,30,1
+23,Mumbai,Instagram,Donor,26,3,0,3,941.23,2885.09,0.604,75,0
+29,Delhi NCR,Facebook,Donor+Volunteer,5,6,14,5,356.85,1866.62,0.337,16,0
+27,Kanpur,Website,Volunteer,21,4,12,0,1147.25,0.0,0.876,22,0
+30,Lucknow,WhatsApp,Donor,14,2,1,2,779.87,1603.57,0.731,54,1
+35,Bengaluru,Facebook,Donor,4,1,0,5,643.68,2879.38,0.423,111,1
+27,Kanpur,WhatsApp,Volunteer,23,3,14,0,385.03,0.0,0.482,4,1
+29,Kanpur,Website,Volunteer,20,4,13,1,510.36,484.63,0.524,88,0
+30,Kanpur,Instagram,Volunteer,15,5,16,1,1266.99,1388.26,0.424,70,1
+29,Kanpur,Referral,Donor+Volunteer,29,6,17,5,1004.57,5859.03,0.08,17,0
+17,Bengaluru,Facebook,Volunteer,8,2,17,1,418.73,411.65,0.469,19,1
+24,Mumbai,Referral,Donor+Volunteer,19,4,12,3,746.47,2367.35,0.05,2,0
+28,Delhi NCR,Website,Donor+Volunteer,28,4,17,8,973.39,6550.64,0.878,0,0
+35,Kanpur,Facebook,Donor,27,0,0,2,443.16,1029.71,0.658,29,1
+28,Delhi NCR,WhatsApp,Donor+Volunteer,4,4,11,4,1133.76,4659.49,0.367,4,1
+24,Delhi NCR,Campus Drive,Donor,15,5,0,4,119.89,533.34,0.845,9,0
+24,Kanpur,Referral,Donor+Volunteer,35,2,8,6,1126.77,7556.86,0.894,84,0
+37,Delhi NCR,Facebook,Donor,1,5,0,4,1075.88,3884.32,0.322,38,1
+29,Lucknow,Referral,Donor+Volunteer,3,4,9,1,830.8,840.5,0.669,45,0
+28,Mumbai,Facebook,Donor+Volunteer,24,5,12,2,570.62,1351.45,0.733,9,1
+32,Mumbai,Instagram,Donor+Volunteer,27,2,15,6,318.69,1598.27,0.426,79,1
+17,Kanpur,WhatsApp,Donor+Volunteer,34,2,17,5,699.06,3751.23,0.135,91,1
+29,Lucknow,Referral,Donor,29,0,0,8,930.41,8819.58,0.494,33,0
+42,Mumbai,Campus Drive,Donor,24,4,0,4,1150.61,4235.31,0.533,109,1
+23,Delhi NCR,Campus Drive,Volunteer,24,1,14,1,372.53,426.39,0.661,83,1
+44,Bengaluru,Website,Donor,4,2,3,4,497.05,2333.08,0.295,59,0
+42,Mumbai,Facebook,Volunteer,3,3,11,2,510.91,1122.81,0.346,59,0
+21,Kanpur,Referral,Donor,34,2,0,3,172.12,460.87,0.119,5,1
+24,Kanpur,Website,Donor+Volunteer,23,2,17,7,1523.63,9957.23,0.607,14,0
+41,Mumbai,Referral,Volunteer,23,1,7,0,1621.43,0.0,0.789,3,1
+43,Kanpur,Facebook,Donor+Volunteer,5,3,7,3,341.07,1158.87,0.624,0,0
+30,Delhi NCR,Campus Drive,Donor,31,4,0,6,2078.05,14211.92,0.15,7,0
+39,Other,Instagram,Donor+Volunteer,6,6,16,3,584.84,1847.66,0.289,95,0
+29,Delhi NCR,Campus Drive,Donor+Volunteer,10,3,13,3,1139.01,3215.46,0.423,12,0
+31,Lucknow,Website,Volunteer,7,2,16,1,1090.19,905.65,0.743,158,0
+39,Mumbai,WhatsApp,Volunteer,21,3,14,1,46.99,51.75,0.926,40,0
+33,Delhi NCR,Instagram,Donor+Volunteer,20,1,9,5,721.73,3935.63,0.25,12,1
+31,Delhi NCR,Website,Donor,3,2,1,6,321.33,2246.18,0.588,30,0
+36,Other,Facebook,Volunteer,22,1,11,0,92.71,0.0,0.667,11,0
+34,Lucknow,Instagram,Donor,4,3,1,6,799.05,5424.64,0.131,186,1
+34,Other,Website,Donor,28,4,1,2,1029.68,2261.96,0.266,84,1
+18,Other,Facebook,Donor,12,2,1,4,425.1,1789.29,0.811,1,1
+20,Kanpur,Campus Drive,Donor,5,2,0,9,760.09,6640.97,0.083,132,1
+17,Kanpur,WhatsApp,Donor,13,3,0,4,1573.91,7308.27,0.178,57,1
+20,Kanpur,Facebook,Donor,23,2,1,4,582.59,2471.08,0.885,3,0
+34,Kanpur,Referral,Donor+Volunteer,30,2,13,1,213.96,205.26,0.529,49,1
+21,Kanpur,Facebook,Volunteer,25,3,11,0,1220.07,0.0,0.222,46,1
+35,Mumbai,Facebook,Donor+Volunteer,27,1,9,4,514.43,1885.45,0.35,11,0
+31,Kanpur,WhatsApp,Volunteer,14,6,17,0,399.58,0.0,0.594,63,0
+44,Lucknow,Referral,Donor,16,2,3,4,550.5,2004.38,0.714,4,1
+24,Bengaluru,Website,Volunteer,22,2,12,2,535.33,951.28,0.764,30,0
+36,Kanpur,Website,Volunteer,21,2,13,0,132.99,0.0,0.192,0,1
+33,Bengaluru,Facebook,Donor,21,4,0,4,850.55,2952.87,0.489,155,1
+17,Lucknow,Referral,Volunteer,8,1,7,1,839.47,940.34,0.3,62,1
+28,Kanpur,Referral,Donor,16,2,0,4,562.74,2236.89,0.226,7,1
+42,Mumbai,WhatsApp,Volunteer,31,4,10,1,792.9,816.33,0.455,18,1
+35,Mumbai,Campus Drive,Volunteer,10,3,14,1,1078.07,926.01,0.573,7,0
+31,Bengaluru,Website,Donor,32,3,0,6,830.65,4634.18,0.296,65,0
+25,Mumbai,WhatsApp,Donor,34,3,0,5,385.32,1857.31,0.274,2,1
+23,Bengaluru,Instagram,Donor+Volunteer,9,6,13,4,315.78,1418.84,0.395,82,0
+18,Lucknow,Website,Volunteer,17,3,13,0,2279.85,0.0,0.795,128,0
+25,Kanpur,WhatsApp,Donor,11,3,0,2,845.9,1504.33,0.475,50,1
+26,Bengaluru,Website,Donor+Volunteer,32,1,8,6,611.28,3838.12,0.245,10,1
+18,Bengaluru,Campus Drive,Donor,10,2,1,4,992.34,3562.03,0.748,20,1
+35,Other,Instagram,Volunteer,22,4,13,1,428.72,512.45,0.432,29,1
+27,Delhi NCR,Campus Drive,Donor+Volunteer,17,3,16,10,1228.08,14501.78,0.488,41,0
+29,Lucknow,Instagram,Donor,4,3,0,4,519.86,2132.06,0.493,49,0
+26,Bengaluru,Facebook,Donor,25,2,1,5,103.24,557.27,0.242,36,0
+30,Lucknow,WhatsApp,Donor,21,3,1,6,642.02,4316.58,0.224,19,0
+34,Other,Instagram,Donor,1,1,0,5,282.0,1534.64,0.076,99,1
+35,Bengaluru,Campus Drive,Donor,25,2,0,2,586.52,1266.8,0.056,3,1
+38,Delhi NCR,Website,Volunteer,17,2,11,0,527.83,0.0,0.646,28,1
+25,Bengaluru,Instagram,Donor,24,3,2,4,909.08,3776.62,0.377,67,0
+41,Bengaluru,WhatsApp,Volunteer,2,5,12,1,1806.18,1904.65,0.012,2,0
+23,Kanpur,Instagram,Donor+Volunteer,15,3,15,7,1146.74,9148.64,0.879,54,0
+44,Other,Referral,Donor+Volunteer,32,6,11,2,844.35,1803.46,0.821,77,0
+19,Delhi NCR,Website,Volunteer,6,2,14,1,750.09,819.98,0.421,48,0
+36,Bengaluru,WhatsApp,Donor,1,5,1,6,864.9,4637.6,0.774,0,0
+22,Lucknow,WhatsApp,Volunteer,23,6,10,0,1659.8,0.0,0.76,8,0
+43,Bengaluru,Facebook,Volunteer,17,6,15,2,982.18,1687.23,0.546,18,0
+37,Lucknow,Campus Drive,Volunteer,34,3,11,0,105.48,0.0,0.226,11,0
+18,Kanpur,Facebook,Donor,29,4,0,4,295.39,1160.64,0.471,147,1
+22,Other,WhatsApp,Donor+Volunteer,9,3,13,1,1375.07,1648.52,0.391,47,1
+19,Kanpur,Website,Volunteer,13,2,11,0,829.8,0.0,0.303,15,1
+32,Lucknow,Instagram,Donor,6,5,1,5,1638.28,9129.95,0.614,119,1
+24,Other,Instagram,Donor,6,4,2,1,1097.84,1024.95,0.7,60,0
+18,Other,Website,Volunteer,20,2,7,0,732.47,0.0,0.541,15,1
+33,Delhi NCR,WhatsApp,Donor+Volunteer,3,0,7,5,723.19,3782.41,0.159,21,0
+25,Mumbai,Instagram,Volunteer,17,0,8,0,423.85,0.0,0.241,10,0
+28,Delhi NCR,Instagram,Donor+Volunteer,12,5,16,6,575.81,3170.77,0.879,159,0
+19,Lucknow,Instagram,Donor,1,6,1,1,229.73,234.2,0.092,32,0
+27,Lucknow,Campus Drive,Volunteer,17,1,12,0,346.69,0.0,0.507,101,1
+17,Mumbai,Campus Drive,Volunteer,3,2,14,1,278.02,287.93,0.373,19,0
+39,Bengaluru,Referral,Donor,26,5,0,2,664.07,1548.71,0.575,88,1
+29,Bengaluru,Facebook,Donor,15,4,0,8,462.98,4293.9,0.697,2,0
+31,Bengaluru,Website,Donor+Volunteer,32,3,7,7,148.43,1234.75,0.624,181,1
+42,Kanpur,Website,Donor,32,2,0,2,994.36,2121.91,0.75,109,1
+21,Delhi NCR,Website,Volunteer,4,0,9,0,499.97,0.0,0.61,20,0
+37,Kanpur,Referral,Donor,18,4,0,4,1199.93,5438.04,0.566,67,0
+33,Delhi NCR,Campus Drive,Donor,19,5,1,7,950.28,6042.19,0.658,62,1
+41,Delhi NCR,WhatsApp,Donor,35,2,0,8,2453.91,19061.47,0.777,104,1
+39,Bengaluru,WhatsApp,Donor+Volunteer,14,3,14,3,668.32,1795.15,0.505,16,0
+40,Lucknow,Referral,Donor+Volunteer,33,7,12,4,430.7,1381.13,0.776,28,0
+41,Kanpur,WhatsApp,Donor+Volunteer,14,5,14,2,342.14,598.9,0.745,90,1
+22,Kanpur,Website,Volunteer,34,3,5,0,1064.18,0.0,0.23,67,1
+44,Bengaluru,Facebook,Donor,4,1,2,3,1135.31,3705.43,0.265,22,1
+37,Mumbai,Instagram,Volunteer,24,3,11,1,677.31,657.14,0.632,84,0
+38,Kanpur,Campus Drive,Volunteer,29,4,12,0,816.09,0.0,0.822,2,0
+27,Kanpur,Campus Drive,Donor+Volunteer,19,1,12,6,1401.2,9287.34,0.345,68,1
+34,Mumbai,Referral,Donor,6,3,0,2,1099.73,2491.98,0.516,10,1
+20,Kanpur,Campus Drive,Volunteer,33,3,16,0,848.59,0.0,0.636,15,1
+19,Bengaluru,Website,Donor,19,4,1,3,239.38,758.93,0.057,30,1
+29,Mumbai,WhatsApp,Donor,1,1,0,7,355.13,2447.66,0.607,26,1
+39,Kanpur,Website,Volunteer,5,2,11,0,513.1,0.0,0.313,33,0
+25,Kanpur,Referral,Volunteer,27,3,10,0,538.28,0.0,0.524,35,1
+37,Other,Website,Donor,16,2,1,6,383.91,2038.95,0.111,18,1
+22,Lucknow,WhatsApp,Donor,6,1,1,0,346.79,0.0,0.29,8,1
+42,Lucknow,Facebook,Volunteer,13,1,10,0,555.36,0.0,0.569,65,1
+44,Bengaluru,Referral,Donor+Volunteer,35,3,10,3,757.07,1817.74,0.465,22,0
+28,Other,Facebook,Donor+Volunteer,19,0,10,3,964.97,2544.29,0.353,31,1
+18,Other,Instagram,Donor+Volunteer,12,3,9,1,136.39,119.39,0.489,46,1
+19,Bengaluru,Facebook,Donor+Volunteer,16,1,11,4,466.43,2027.75,0.631,108,0
+19,Lucknow,Instagram,Donor,10,1,1,5,154.27,725.84,0.528,55,1
+44,Kanpur,Instagram,Volunteer,25,7,17,0,670.84,0.0,0.232,2,0
+28,Bengaluru,Facebook,Volunteer,20,3,14,0,662.69,0.0,0.178,82,1
+31,Delhi NCR,Referral,Donor,31,2,2,4,622.47,2395.26,0.706,204,1
+25,Delhi NCR,WhatsApp,Donor+Volunteer,4,4,14,5,553.4,2327.82,0.551,28,1
+39,Other,Website,Donor,23,4,0,5,473.57,2399.15,0.602,157,1
+24,Kanpur,Website,Donor+Volunteer,2,0,13,0,624.51,0.0,0.403,35,1
+27,Delhi NCR,WhatsApp,Volunteer,22,3,13,2,981.74,2191.64,0.659,27,1
+32,Kanpur,Instagram,Volunteer,8,3,14,1,501.78,515.15,0.619,18,0
+42,Delhi NCR,Instagram,Volunteer,7,7,13,1,252.67,275.31,0.378,48,0
+43,Kanpur,Referral,Donor+Volunteer,14,3,7,8,814.35,6302.46,0.696,11,1
+41,Kanpur,Campus Drive,Volunteer,3,2,10,1,1140.45,1086.39,0.209,4,1
+38,Kanpur,Facebook,Volunteer,16,4,9,1,241.48,202.67,0.734,1,0
+20,Mumbai,Instagram,Donor,19,2,0,2,207.95,419.87,0.78,15,0
+44,Mumbai,Website,Volunteer,18,2,10,0,233.74,0.0,0.548,22,1
+17,Delhi NCR,Referral,Donor,16,3,0,4,617.99,2440.42,0.36,36,1
+40,Other,Facebook,Volunteer,8,0,14,0,1894.45,0.0,0.859,15,0
+23,Lucknow,Referral,Volunteer,33,0,7,1,1701.51,1927.81,0.4,186,1
+18,Lucknow,Facebook,Volunteer,12,3,12,2,816.34,1796.46,0.187,15,1
+40,Bengaluru,Facebook,Donor,11,4,3,5,228.39,979.27,0.706,26,1
+44,Kanpur,WhatsApp,Donor,5,6,0,2,1688.97,3542.86,0.73,4,0
+21,Other,Instagram,Volunteer,27,4,19,3,1747.77,4363.11,0.327,13,0
+23,Kanpur,Referral,Donor,12,2,0,6,334.11,2160.72,0.444,2,1
+20,Other,Referral,Donor,17,2,1,3,677.06,1935.18,0.464,36,1
+21,Kanpur,WhatsApp,Donor,6,8,0,5,1136.49,4847.13,0.645,62,0
+40,Bengaluru,Website,Donor+Volunteer,33,4,9,3,1544.86,5305.76,0.821,9,1
+17,Delhi NCR,Website,Volunteer,5,3,12,0,605.16,0.0,0.339,20,1
+17,Other,Instagram,Donor,28,1,1,2,1215.43,2289.6,0.364,0,1
+31,Kanpur,Instagram,Donor,14,2,0,8,873.59,5676.87,0.262,82,1
+36,Delhi NCR,Campus Drive,Donor,5,1,0,4,839.95,3409.94,0.901,68,1
+35,Other,WhatsApp,Donor+Volunteer,33,3,13,5,786.02,4595.43,0.592,2,0
+26,Delhi NCR,Website,Volunteer,19,4,8,0,1953.09,0.0,0.397,20,1
+44,Mumbai,Facebook,Donor,22,0,1,4,706.37,3358.54,0.352,139,1
+34,Mumbai,Referral,Donor,5,2,3,6,952.4,4883.41,0.244,22,0
+44,Delhi NCR,Instagram,Donor,2,5,0,3,1960.62,6042.56,0.858,33,0
+19,Mumbai,Referral,Volunteer,30,5,17,2,1000.19,2238.93,0.472,19,0
+27,Delhi NCR,Referral,Donor+Volunteer,4,3,10,6,446.87,2708.61,0.338,40,0
+31,Other,Campus Drive,Donor,33,1,3,4,652.06,2181.6,0.771,172,1
+43,Kanpur,Website,Donor,13,3,1,3,361.23,1119.62,0.377,269,1
+27,Lucknow,Instagram,Donor,20,2,0,5,643.92,3363.5,0.581,67,1
+33,Other,Referral,Donor+Volunteer,7,5,18,2,605.76,1322.35,0.268,23,0
+33,Bengaluru,Instagram,Donor,15,1,0,7,507.69,3925.15,0.402,30,1
+22,Delhi NCR,Facebook,Donor+Volunteer,23,3,16,4,786.71,3487.67,0.469,19,0
+21,Mumbai,Campus Drive,Volunteer,14,3,13,0,166.58,0.0,0.469,190,1
+24,Lucknow,Facebook,Donor,23,4,0,2,2241.62,3973.61,0.297,55,1
+18,Kanpur,Instagram,Donor,19,2,1,2,614.99,1182.86,0.761,26,1
+32,Delhi NCR,Instagram,Donor,29,2,1,2,679.11,1508.24,0.519,0,0
+36,Lucknow,Website,Volunteer,20,1,12,0,1669.99,0.0,0.475,33,0
+40,Delhi NCR,Referral,Donor+Volunteer,29,0,14,5,990.5,4118.39,0.452,185,1
+28,Kanpur,Referral,Volunteer,24,2,15,0,498.13,0.0,0.788,33,0
+22,Other,Facebook,Volunteer,18,2,5,0,552.13,0.0,0.638,9,0
+17,Other,Campus Drive,Donor,10,1,1,3,1368.16,3653.63,0.257,1,1
+20,Mumbai,WhatsApp,Donor+Volunteer,8,5,6,9,1495.95,13494.84,0.642,19,0
+33,Delhi NCR,Referral,Donor+Volunteer,26,7,13,3,457.63,1431.15,0.322,112,0
+29,Lucknow,Website,Donor,29,2,1,5,1643.87,6607.61,0.869,255,1
+34,Bengaluru,Facebook,Donor+Volunteer,10,2,10,7,180.77,1407.22,0.483,130,0
+21,Mumbai,Facebook,Volunteer,17,2,14,0,1789.19,0.0,0.65,58,0
+40,Kanpur,WhatsApp,Volunteer,2,1,12,0,884.1,0.0,0.483,36,1
+40,Other,Website,Volunteer,6,2,14,0,1630.05,0.0,0.151,40,1
+43,Bengaluru,Campus Drive,Donor+Volunteer,5,2,13,6,1062.75,6617.67,0.38,34,1
+19,Other,Website,Volunteer,28,5,9,1,480.68,466.57,0.539,55,0
+27,Mumbai,Campus Drive,Donor,5,0,1,2,638.62,1192.85,0.66,24,1
+29,Mumbai,Website,Donor,18,3,1,4,494.69,2030.71,0.794,49,1
+20,Delhi NCR,Website,Donor+Volunteer,26,2,24,0,389.47,0.0,0.253,5,1
+42,Other,Instagram,Donor,20,5,0,5,961.11,3888.75,0.359,13,1
+43,Bengaluru,Facebook,Donor,27,3,0,3,130.83,466.18,0.978,81,0
+30,Kanpur,Website,Volunteer,12,5,11,0,609.83,0.0,0.086,105,1
+38,Kanpur,WhatsApp,Volunteer,7,6,10,0,736.93,0.0,0.521,34,0
+27,Lucknow,Website,Volunteer,3,3,13,1,137.4,151.71,0.195,1,0
+43,Bengaluru,Referral,Donor+Volunteer,10,5,13,9,868.21,7467.14,0.192,117,1
+26,Other,Facebook,Donor,34,2,1,4,1060.12,4667.28,0.76,54,1
+35,Kanpur,Referral,Donor,25,0,0,2,955.38,1824.22,0.525,24,0
+34,Delhi NCR,Facebook,Donor,35,6,1,6,945.67,6578.93,0.659,41,0
+22,Lucknow,Referral,Donor+Volunteer,16,5,16,5,750.56,3268.27,0.272,25,0
+43,Other,Website,Volunteer,2,3,14,0,303.5,0.0,0.77,28,0
+31,Bengaluru,Website,Donor,24,6,0,6,32.34,198.02,0.661,98,0
+37,Bengaluru,Instagram,Donor+Volunteer,10,3,10,5,596.87,2768.53,0.523,7,0
+26,Delhi NCR,WhatsApp,Donor+Volunteer,22,1,11,2,478.63,928.25,0.246,4,1
+21,Delhi NCR,Referral,Donor+Volunteer,26,0,11,2,735.76,1467.06,0.768,0,1
+42,Lucknow,Campus Drive,Donor+Volunteer,27,2,14,4,372.38,1701.84,0.197,16,0
+21,Kanpur,Instagram,Donor,29,2,2,4,1418.71,5727.48,0.594,7,1
+26,Bengaluru,Referral,Donor+Volunteer,20,4,14,8,176.41,1333.64,0.143,11,0
+44,Bengaluru,Referral,Volunteer,27,5,9,0,431.09,0.0,0.871,0,0
+21,Other,Instagram,Donor+Volunteer,20,1,9,2,576.1,1110.11,0.482,11,0
+19,Other,Website,Volunteer,19,4,12,0,963.28,0.0,0.166,18,0
+39,Delhi NCR,Referral,Donor+Volunteer,20,3,12,5,966.68,5309.23,0.146,1,0
+22,Bengaluru,Website,Volunteer,35,2,10,0,1278.56,0.0,0.753,42,1
+20,Other,Instagram,Donor,2,3,0,3,1158.49,3088.45,0.407,37,1
+34,Bengaluru,Website,Volunteer,30,2,11,2,604.44,1150.69,0.193,4,0
+44,Kanpur,Facebook,Donor+Volunteer,34,3,12,3,1222.21,3461.88,0.174,40,0
+25,Delhi NCR,Campus Drive,Donor+Volunteer,22,5,12,4,609.72,2333.27,0.172,297,1
+33,Kanpur,Referral,Donor,3,2,1,3,163.77,548.99,0.363,130,1
+29,Other,WhatsApp,Donor,6,5,2,0,182.11,0.0,0.06,0,1
+43,Mumbai,Campus Drive,Donor,15,1,1,1,562.68,563.11,0.498,71,1
+31,Kanpur,Website,Volunteer,27,0,12,0,283.22,0.0,0.242,19,0
+36,Mumbai,Referral,Donor+Volunteer,10,4,15,3,640.32,1715.17,0.764,2,0
+33,Mumbai,Website,Donor,9,6,0,1,1182.1,1285.51,0.456,15,1
+29,Lucknow,Facebook,Volunteer,33,4,13,1,520.97,530.79,0.176,17,0
+32,Kanpur,Instagram,Donor+Volunteer,32,3,6,8,108.6,850.31,0.931,33,0
+38,Mumbai,Referral,Volunteer,6,5,14,1,1006.86,1131.62,0.472,48,1
+20,Delhi NCR,Facebook,Volunteer,2,2,17,0,478.83,0.0,0.147,62,1
+21,Bengaluru,Facebook,Volunteer,29,2,11,0,575.68,0.0,0.769,12,0
+21,Delhi NCR,Referral,Volunteer,4,2,15,1,2665.49,2730.58,0.861,17,1
+25,Bengaluru,Website,Donor,1,4,1,1,1279.72,1335.61,0.522,16,0
+33,Delhi NCR,WhatsApp,Volunteer,19,3,10,1,1492.19,1716.05,0.193,20,0
+29,Delhi NCR,Facebook,Volunteer,26,5,16,1,531.74,599.29,0.858,358,1
+18,Bengaluru,Campus Drive,Donor+Volunteer,25,2,12,6,2292.19,14311.86,0.258,67,0
+29,Delhi NCR,Facebook,Volunteer,10,2,12,0,334.21,0.0,0.462,165,0
+38,Kanpur,WhatsApp,Donor+Volunteer,15,3,12,3,166.69,486.73,0.322,53,1
+37,Kanpur,Website,Donor,22,3,2,4,2559.66,10432.67,0.421,23,1
+43,Bengaluru,Website,Volunteer,21,4,17,1,111.25,91.76,0.672,22,0
+39,Mumbai,Campus Drive,Donor,22,1,0,4,481.09,1608.66,0.842,30,1
+35,Mumbai,Facebook,Donor,34,0,0,2,1017.92,2304.1,0.889,24,1
+19,Kanpur,Website,Volunteer,30,1,20,0,537.16,0.0,0.574,79,1
+26,Kanpur,WhatsApp,Donor+Volunteer,25,4,15,3,407.26,1060.21,0.35,28,0
+18,Kanpur,Referral,Donor,28,3,1,6,707.08,4744.51,0.715,15,0
+29,Lucknow,Instagram,Volunteer,1,4,12,1,674.12,539.61,0.35,67,0
+35,Delhi NCR,Instagram,Donor+Volunteer,4,1,10,3,769.79,2108.37,0.404,86,0
+42,Lucknow,Instagram,Donor,7,5,0,4,1586.63,6559.86,0.172,24,1
+33,Delhi NCR,Facebook,Volunteer,9,3,12,1,1059.05,1099.48,0.637,49,0
+37,Other,Campus Drive,Volunteer,19,4,11,0,590.35,0.0,0.77,2,0
+30,Lucknow,Website,Volunteer,1,4,11,1,845.23,847.23,0.597,33,0
+28,Delhi NCR,Referral,Donor,10,4,0,1,14.86,14.92,0.305,2,1
+37,Bengaluru,WhatsApp,Donor,9,1,0,4,622.67,2715.15,0.186,1,1
+28,Lucknow,Referral,Donor+Volunteer,32,4,12,3,895.16,2684.0,0.625,42,1
+27,Mumbai,WhatsApp,Volunteer,32,3,13,1,373.29,389.49,0.332,16,1
+23,Bengaluru,Facebook,Donor,6,2,3,3,493.78,1717.04,0.624,61,1
+20,Other,Instagram,Donor+Volunteer,17,5,13,4,1284.17,4934.19,0.727,101,0
+35,Kanpur,Facebook,Donor,10,4,0,10,278.88,2660.65,0.411,6,0
+17,Other,Campus Drive,Volunteer,27,3,8,2,1307.81,2096.21,0.705,58,1
+44,Delhi NCR,Campus Drive,Donor,35,4,0,3,1967.76,6171.11,0.876,32,0
+40,Lucknow,WhatsApp,Donor+Volunteer,21,4,16,3,505.09,1230.26,0.687,5,0
+19,Delhi NCR,Website,Donor,25,3,0,3,282.87,850.02,0.777,47,1
+29,Other,Website,Donor,28,1,0,3,390.07,1312.62,0.616,42,1
+31,Delhi NCR,WhatsApp,Donor,15,2,2,3,1875.84,5739.89,0.628,32,1
+18,Lucknow,Campus Drive,Donor,4,0,0,1,267.74,243.07,0.075,117,1
+27,Mumbai,Campus Drive,Donor+Volunteer,29,4,14,4,283.55,1264.03,0.751,33,0
+20,Kanpur,Campus Drive,Donor+Volunteer,9,1,14,6,109.01,593.81,0.23,209,0
+35,Kanpur,Facebook,Donor,27,5,0,3,485.53,1592.36,0.587,32,1
+33,Kanpur,Campus Drive,Volunteer,26,1,6,2,788.42,1646.38,0.653,5,0
+19,Kanpur,Referral,Volunteer,19,4,14,0,1710.86,0.0,0.737,28,1
+44,Kanpur,Instagram,Donor+Volunteer,28,1,19,4,522.08,2426.74,0.642,9,0
+34,Kanpur,Campus Drive,Volunteer,17,6,11,0,995.72,0.0,0.289,40,1
+24,Mumbai,WhatsApp,Donor,20,4,0,6,397.05,2848.84,0.276,53,1
+38,Kanpur,Instagram,Volunteer,23,1,7,1,237.26,190.5,0.611,28,0
+41,Lucknow,Facebook,Volunteer,32,3,13,0,1555.18,0.0,0.676,4,0
+40,Bengaluru,WhatsApp,Donor,33,3,1,3,771.76,2037.32,0.454,28,1
+42,Delhi NCR,Instagram,Volunteer,5,4,17,1,1056.38,851.02,0.673,3,0
+35,Mumbai,WhatsApp,Donor,34,2,1,6,754.58,4948.3,0.125,51,0
+21,Kanpur,Facebook,Donor+Volunteer,11,4,11,4,159.64,687.97,0.823,70,1
+23,Kanpur,Referral,Donor,3,3,1,7,1278.79,9998.33,0.621,147,1
+37,Kanpur,Facebook,Volunteer,33,3,7,1,376.65,339.99,0.655,7,1
+24,Kanpur,Facebook,Volunteer,11,2,14,1,957.25,935.94,0.669,34,0
+44,Lucknow,WhatsApp,Volunteer,16,4,14,0,250.16,0.0,0.644,37,0
+21,Kanpur,Website,Donor,18,3,0,2,267.91,522.91,0.109,115,1
+33,Kanpur,Campus Drive,Volunteer,30,1,18,3,402.61,1303.16,0.4,44,1
+21,Kanpur,Campus Drive,Volunteer,10,1,11,0,319.19,0.0,0.43,7,1
+20,Delhi NCR,Referral,Volunteer,18,2,10,1,227.32,192.28,0.128,25,1
+38,Kanpur,Referral,Volunteer,19,2,13,0,2516.33,0.0,0.751,47,0
+35,Lucknow,Campus Drive,Volunteer,13,1,10,0,685.75,0.0,0.622,54,0
+43,Delhi NCR,Website,Donor+Volunteer,3,6,10,9,139.58,1334.52,0.39,89,0
+37,Mumbai,Campus Drive,Donor,10,2,2,4,239.41,825.52,0.695,8,1
+18,Kanpur,Website,Donor+Volunteer,1,5,7,3,338.83,922.16,0.667,136,1
+27,Bengaluru,Referral,Volunteer,27,7,12,1,455.99,436.51,0.173,2,0
+38,Mumbai,Instagram,Donor,8,5,0,2,1110.72,2025.89,0.538,185,1
+29,Kanpur,WhatsApp,Donor,17,4,0,3,788.59,2108.19,0.162,87,1
+31,Bengaluru,Referral,Donor,9,3,1,3,672.1,2262.58,0.189,48,1
+28,Other,Referral,Donor+Volunteer,6,4,10,2,173.54,366.27,0.318,59,0
+38,Kanpur,Facebook,Volunteer,25,1,12,1,981.94,1007.66,0.355,3,0
+37,Lucknow,Facebook,Donor+Volunteer,28,2,11,6,162.32,867.16,0.375,1,0
+38,Bengaluru,Facebook,Volunteer,33,4,10,0,573.04,0.0,0.331,4,0
+27,Mumbai,WhatsApp,Volunteer,9,1,12,0,828.74,0.0,0.5,4,1
+23,Kanpur,Facebook,Donor,18,4,1,4,850.23,3802.16,0.547,35,0
+44,Kanpur,Website,Donor,21,6,0,4,749.76,3558.87,0.812,10,0
+21,Lucknow,Campus Drive,Volunteer,2,3,14,0,773.87,0.0,0.638,88,1
+33,Delhi NCR,Instagram,Donor,15,1,0,1,727.15,870.5,0.528,26,1
+40,Mumbai,Referral,Donor,28,2,0,6,201.64,1282.94,0.764,53,0
+36,Lucknow,Website,Volunteer,18,4,12,1,191.44,169.8,0.262,47,0
+25,Delhi NCR,Instagram,Volunteer,34,3,7,1,1191.91,1050.7,0.647,17,1
+30,Mumbai,Website,Donor+Volunteer,22,1,12,2,1204.04,2239.09,0.36,12,0
+42,Kanpur,Website,Donor+Volunteer,11,7,12,2,264.61,424.89,0.752,18,0
+28,Lucknow,Referral,Volunteer,13,2,7,0,758.6,0.0,0.629,71,0
+22,Mumbai,Campus Drive,Volunteer,4,5,14,1,875.9,794.85,0.305,39,0
+33,Bengaluru,Facebook,Volunteer,22,6,10,1,672.7,757.51,0.815,13,0
+35,Delhi NCR,WhatsApp,Donor+Volunteer,7,1,10,4,1313.22,4956.98,0.668,76,1
+35,Delhi NCR,Campus Drive,Donor,24,0,0,3,468.04,1392.86,0.443,2,1
+42,Kanpur,WhatsApp,Volunteer,4,2,7,1,502.42,596.01,0.185,54,1
+32,Delhi NCR,Referral,Donor+Volunteer,28,3,11,2,1322.98,2373.08,0.517,26,0
+28,Delhi NCR,Referral,Donor,15,5,1,9,207.41,2031.9,0.677,59,0
+28,Kanpur,Referral,Volunteer,1,0,17,0,1160.11,0.0,0.752,118,1
+36,Lucknow,Instagram,Volunteer,3,0,11,1,1760.37,1563.91,0.524,62,1
+22,Lucknow,WhatsApp,Donor,14,3,1,4,965.41,3863.18,0.398,26,0
+39,Kanpur,Campus Drive,Donor,1,4,0,2,634.01,1192.04,0.86,7,1
+42,Lucknow,Campus Drive,Donor,21,3,1,3,216.04,718.61,0.466,73,1
+20,Kanpur,Website,Donor,29,4,0,5,755.77,3963.99,0.504,27,1
+22,Lucknow,Website,Donor,5,3,0,2,364.25,721.5,0.312,3,1
+27,Kanpur,Website,Donor+Volunteer,10,5,12,4,532.91,2369.84,0.737,57,1
+17,Bengaluru,Referral,Donor,28,6,0,2,866.1,1548.69,0.663,15,0
+40,Delhi NCR,Campus Drive,Volunteer,21,3,15,0,322.69,0.0,0.209,2,0
+39,Mumbai,WhatsApp,Donor,7,4,0,3,248.69,855.11,0.767,104,1
+31,Bengaluru,Referral,Donor+Volunteer,3,1,16,4,432.71,1992.97,0.825,29,0
+43,Delhi NCR,Instagram,Donor,20,3,0,5,1631.92,9085.47,0.564,14,1
+27,Kanpur,Website,Volunteer,19,3,8,0,878.51,0.0,0.325,56,1
+41,Delhi NCR,Referral,Donor+Volunteer,35,2,14,3,359.88,1287.71,0.738,97,1
+35,Delhi NCR,Referral,Donor+Volunteer,4,4,16,3,393.16,1122.67,0.633,0,0
+34,Mumbai,Instagram,Donor,5,3,0,2,1440.19,3040.1,0.098,52,1
+33,Delhi NCR,Facebook,Donor+Volunteer,1,5,12,5,189.87,820.65,0.548,65,1
+35,Kanpur,Campus Drive,Volunteer,4,3,15,1,1609.46,1918.77,0.276,10,0
+37,Lucknow,WhatsApp,Volunteer,12,3,13,2,312.35,675.67,0.851,30,0
+30,Lucknow,Facebook,Donor,27,2,1,2,1565.83,3449.06,0.406,4,0
+43,Mumbai,Website,Donor,23,0,1,3,1186.55,2941.38,0.413,61,1
+34,Delhi NCR,Referral,Volunteer,25,4,9,1,279.53,308.98,0.109,84,1
+44,Lucknow,Instagram,Volunteer,21,3,11,0,1064.55,0.0,0.547,5,1
+35,Other,Instagram,Volunteer,24,2,10,0,148.14,0.0,0.713,76,1
+31,Mumbai,Campus Drive,Volunteer,25,4,10,0,1348.32,0.0,0.555,66,1
+31,Kanpur,Facebook,Donor+Volunteer,32,6,11,3,273.62,817.47,0.168,19,0
+20,Kanpur,Campus Drive,Donor,32,4,0,6,1350.52,6840.44,0.21,52,1
+23,Kanpur,Referral,Volunteer,5,4,14,0,202.09,0.0,0.562,0,0
+29,Kanpur,Campus Drive,Donor,16,2,0,1,290.14,260.41,0.734,120,1
+19,Kanpur,WhatsApp,Donor+Volunteer,33,1,10,7,1879.85,12364.66,0.539,35,0
+32,Kanpur,Instagram,Volunteer,21,1,10,0,945.88,0.0,0.302,43,1
+25,Lucknow,Instagram,Donor+Volunteer,9,1,11,2,315.89,563.56,0.699,49,0
+24,Kanpur,Website,Donor,6,4,1,7,812.39,4723.55,0.379,37,0
+36,Bengaluru,Website,Donor,35,3,0,2,799.07,1866.56,0.63,87,1
+29,Kanpur,Referral,Donor,22,4,0,7,555.56,3936.23,0.157,42,1
+33,Delhi NCR,WhatsApp,Donor,5,4,0,4,793.52,3042.98,0.705,107,1
+33,Delhi NCR,Facebook,Donor,23,2,1,2,1451.25,2943.17,0.445,39,0
+33,Other,Campus Drive,Donor+Volunteer,17,6,9,6,1164.01,7342.46,0.674,8,0
+17,Kanpur,Referral,Donor,12,3,1,3,976.05,3422.28,0.722,110,1
+24,Lucknow,Website,Donor,23,1,1,4,308.13,1074.11,0.384,51,0
+35,Other,Campus Drive,Donor+Volunteer,16,3,15,1,199.74,183.41,0.519,54,1
+22,Bengaluru,Website,Volunteer,3,2,16,0,630.32,0.0,0.932,190,1
+19,Bengaluru,Campus Drive,Donor+Volunteer,30,2,8,4,1181.95,4484.21,0.517,3,0
+43,Lucknow,Facebook,Donor,22,3,1,3,87.78,213.05,0.444,25,1
+21,Kanpur,Referral,Volunteer,9,3,10,0,455.17,0.0,0.835,12,0
+29,Mumbai,Campus Drive,Donor,29,3,1,5,930.43,3770.73,0.63,44,1
+31,Other,WhatsApp,Donor,23,3,2,1,1588.69,1900.02,0.538,73,1
+30,Delhi NCR,Instagram,Donor+Volunteer,13,6,7,2,627.14,1143.34,0.178,152,0
+39,Delhi NCR,WhatsApp,Donor,32,6,1,1,429.74,502.55,0.565,27,0
+32,Lucknow,WhatsApp,Volunteer,23,3,14,0,672.75,0.0,0.357,69,0
+34,Bengaluru,Instagram,Volunteer,17,3,10,0,977.81,0.0,0.861,112,1
+38,Kanpur,WhatsApp,Donor,21,3,1,2,132.81,216.02,0.45,51,1
+38,Lucknow,Campus Drive,Donor+Volunteer,2,2,9,6,295.53,1476.41,0.43,12,0
+27,Delhi NCR,Campus Drive,Donor,6,3,0,3,327.96,976.63,0.663,42,1
+19,Delhi NCR,Campus Drive,Volunteer,18,3,12,2,501.83,965.99,0.742,157,1
+38,Kanpur,Instagram,Donor+Volunteer,30,3,18,3,1393.02,4356.55,0.697,197,1
+26,Kanpur,WhatsApp,Volunteer,22,1,10,0,272.76,0.0,0.721,46,1
+26,Mumbai,Instagram,Donor+Volunteer,33,4,9,8,381.35,3580.51,0.728,98,0
+37,Lucknow,Campus Drive,Donor,30,1,1,13,192.99,2543.73,0.1,10,0
+32,Delhi NCR,WhatsApp,Volunteer,17,4,7,1,505.49,544.66,0.36,12,1
+28,Kanpur,WhatsApp,Donor,32,2,0,6,544.05,3782.0,0.653,137,1
+18,Delhi NCR,Website,Volunteer,14,2,13,0,578.19,0.0,0.205,6,1
+25,Delhi NCR,Website,Donor+Volunteer,10,5,8,4,2757.54,9837.73,0.726,9,0
+40,Kanpur,Facebook,Donor,34,4,1,3,1174.94,2971.17,0.731,24,0
+19,Lucknow,Referral,Volunteer,9,1,4,0,648.02,0.0,0.216,40,1
+40,Kanpur,Website,Donor,28,1,0,3,966.3,2913.49,0.324,41,1
+41,Kanpur,Instagram,Volunteer,11,5,12,0,412.54,0.0,0.347,15,0
+31,Other,Website,Volunteer,14,3,9,1,2408.65,2334.63,0.713,114,1
+19,Lucknow,Facebook,Donor+Volunteer,19,1,15,6,1212.34,8677.9,0.35,110,1
+35,Bengaluru,WhatsApp,Volunteer,15,1,18,0,1098.77,0.0,0.284,22,0
+34,Lucknow,Facebook,Donor,28,5,1,4,1624.28,6603.18,0.655,25,0
+24,Mumbai,WhatsApp,Donor,24,4,0,7,2027.06,11912.71,0.561,54,0
+42,Bengaluru,WhatsApp,Donor,8,4,1,3,279.26,776.96,0.53,48,1
+33,Delhi NCR,Referral,Donor,9,1,1,6,1495.31,9070.64,0.478,21,0
+24,Delhi NCR,Website,Donor,33,0,1,4,915.64,4316.89,0.651,24,1
+23,Delhi NCR,Instagram,Donor+Volunteer,33,4,8,5,823.12,3936.54,0.392,19,0
+23,Lucknow,Instagram,Volunteer,19,2,14,2,1860.49,3073.39,0.403,12,1
+19,Other,Campus Drive,Volunteer,3,4,11,0,302.17,0.0,0.225,27,1
+17,Bengaluru,WhatsApp,Donor,10,1,0,6,656.56,3381.14,0.794,52,1
+20,Other,Instagram,Donor+Volunteer,1,1,12,2,590.7,1053.8,0.328,60,0
+41,Kanpur,Referral,Volunteer,29,4,19,1,906.23,949.04,0.066,67,0
+21,Mumbai,WhatsApp,Donor,34,2,1,2,936.43,1548.8,0.462,21,0
+17,Other,Referral,Volunteer,13,1,16,0,1454.43,0.0,0.338,65,0
+31,Kanpur,Instagram,Volunteer,1,1,11,2,701.38,1464.18,0.799,0,1
+21,Kanpur,Instagram,Donor,34,3,1,3,1962.88,5704.58,0.707,29,0
+29,Mumbai,Campus Drive,Volunteer,29,4,13,0,980.24,0.0,0.348,71,1
+24,Delhi NCR,Instagram,Volunteer,13,2,10,0,274.22,0.0,0.294,44,1
+24,Bengaluru,WhatsApp,Donor,29,2,0,2,421.53,798.25,0.886,28,0
+21,Kanpur,WhatsApp,Donor+Volunteer,24,4,7,7,1096.28,8529.08,0.32,46,0
+44,Bengaluru,WhatsApp,Donor+Volunteer,26,3,20,5,933.67,4342.77,0.787,106,0
+25,Kanpur,Campus Drive,Volunteer,17,1,19,1,896.01,887.06,0.776,37,0
+17,Kanpur,Campus Drive,Volunteer,7,1,13,0,2156.62,0.0,0.228,72,1
+20,Kanpur,Instagram,Volunteer,13,3,16,1,1352.19,1267.02,0.643,177,1
+19,Bengaluru,Facebook,Volunteer,5,2,12,1,492.82,398.56,0.541,55,1
+18,Mumbai,Facebook,Volunteer,26,3,13,0,604.04,0.0,0.558,38,0
+24,Delhi NCR,Campus Drive,Donor,3,2,0,5,471.63,2725.54,0.585,1,1
+39,Lucknow,Instagram,Volunteer,7,6,12,2,332.12,714.83,0.761,21,0
+25,Bengaluru,Facebook,Donor+Volunteer,1,7,10,6,2257.08,11621.74,0.672,37,0
+18,Lucknow,Instagram,Volunteer,17,4,17,0,927.94,0.0,0.257,71,0
+30,Bengaluru,Instagram,Donor,25,2,0,4,235.1,1087.94,0.359,25,1
+30,Delhi NCR,Instagram,Donor+Volunteer,3,2,7,2,1838.65,3971.53,0.875,144,1
+20,Lucknow,Website,Donor,15,0,0,5,373.83,1606.49,0.782,14,0
+22,Delhi NCR,WhatsApp,Donor,29,5,1,5,812.43,4659.83,0.811,61,1
+27,Lucknow,Instagram,Donor,32,2,0,6,725.56,4007.78,0.101,24,1
+19,Mumbai,Website,Donor,26,4,1,3,168.04,494.86,0.578,29,0
+24,Delhi NCR,Campus Drive,Donor+Volunteer,16,4,15,8,94.78,766.17,0.845,72,0
+19,Kanpur,Facebook,Volunteer,25,4,11,0,1184.99,0.0,0.495,15,0
+30,Bengaluru,WhatsApp,Donor,28,5,1,5,1561.82,9157.29,0.832,4,1
+44,Lucknow,Facebook,Donor+Volunteer,9,3,11,4,850.57,3987.0,0.452,33,0
+29,Delhi NCR,WhatsApp,Donor+Volunteer,1,3,11,4,3228.61,10372.64,0.228,33,1
+29,Other,Facebook,Donor+Volunteer,29,5,10,9,400.69,4214.78,0.473,71,0
+18,Mumbai,WhatsApp,Donor,22,4,0,5,125.3,514.83,0.167,155,0
+29,Kanpur,Facebook,Volunteer,16,3,15,1,948.39,859.53,0.407,2,0
+35,Other,Facebook,Donor+Volunteer,7,4,12,3,294.83,889.79,0.27,40,0
+43,Mumbai,Facebook,Donor+Volunteer,14,3,16,5,653.99,3243.69,0.675,51,0
+22,Lucknow,Facebook,Donor,29,3,0,2,1371.77,2858.45,0.099,191,1
+32,Kanpur,Campus Drive,Donor,19,4,0,5,442.53,2194.46,0.542,128,1
+18,Bengaluru,Instagram,Volunteer,19,3,15,0,654.54,0.0,0.842,56,0
+24,Mumbai,Referral,Donor+Volunteer,2,1,10,5,1512.54,6777.84,0.627,33,1
+33,Delhi NCR,Website,Volunteer,15,3,17,0,590.87,0.0,0.833,7,0
+39,Bengaluru,Referral,Volunteer,3,2,11,0,948.3,0.0,0.777,21,0
+18,Bengaluru,Referral,Donor,11,2,1,6,1033.82,5152.74,0.839,39,0
+26,Kanpur,WhatsApp,Volunteer,30,4,14,0,594.8,0.0,0.943,58,1
+44,Lucknow,Instagram,Donor+Volunteer,18,4,12,3,609.57,1961.65,0.252,45,0
+32,Kanpur,WhatsApp,Donor,2,1,0,5,674.46,3379.78,0.337,56,1
+22,Mumbai,Instagram,Donor+Volunteer,32,7,14,7,402.48,3036.25,0.762,25,0
+44,Kanpur,Instagram,Donor+Volunteer,8,3,12,3,914.76,2385.06,0.269,58,1
+18,Delhi NCR,Facebook,Donor,22,2,0,1,410.1,467.95,0.502,6,1
+18,Bengaluru,Campus Drive,Volunteer,6,6,8,1,457.1,391.28,0.771,7,0
+42,Bengaluru,Facebook,Donor,12,0,0,5,299.65,1438.81,0.874,7,1
+29,Lucknow,Campus Drive,Donor+Volunteer,15,6,8,4,1594.57,5294.63,0.455,99,1
+40,Bengaluru,WhatsApp,Volunteer,28,3,16,0,203.51,0.0,0.762,3,0
+31,Kanpur,Campus Drive,Volunteer,18,3,9,0,2191.6,0.0,0.793,72,1
+44,Bengaluru,WhatsApp,Donor+Volunteer,2,5,15,2,625.39,1471.53,0.539,11,0
+18,Kanpur,Referral,Donor,13,5,0,5,494.71,2710.35,0.837,28,1
+23,Lucknow,Referral,Donor+Volunteer,15,2,15,4,300.21,1220.58,0.307,111,1
+19,Bengaluru,Campus Drive,Volunteer,20,4,14,1,327.9,384.64,0.221,39,0
+24,Kanpur,Campus Drive,Donor,29,3,0,10,408.19,4046.69,0.408,10,1
+39,Kanpur,WhatsApp,Volunteer,29,6,10,0,3792.26,0.0,0.554,15,0
+30,Mumbai,Facebook,Donor+Volunteer,3,1,16,4,407.55,1692.86,0.595,113,0
+40,Mumbai,WhatsApp,Donor,19,3,0,4,965.6,3723.32,0.414,25,1
+39,Mumbai,Facebook,Donor+Volunteer,3,5,10,6,568.51,3872.89,0.607,39,0
+43,Mumbai,Referral,Donor+Volunteer,14,3,11,4,2311.43,8081.41,0.929,27,0
+38,Delhi NCR,Instagram,Donor,4,2,1,1,801.52,819.1,0.472,21,1
+23,Lucknow,Campus Drive,Donor+Volunteer,11,0,12,2,238.92,520.32,0.574,11,1
+37,Lucknow,Facebook,Donor,31,1,1,3,467.49,1629.1,0.499,52,1
+23,Kanpur,WhatsApp,Donor,32,4,1,7,2888.46,23324.23,0.945,57,0
+17,Other,Referral,Donor,27,6,0,4,1213.95,4872.78,0.275,14,0
+33,Delhi NCR,Facebook,Donor+Volunteer,30,2,8,3,659.53,2091.89,0.809,70,1
+25,Delhi NCR,WhatsApp,Volunteer,2,4,11,1,312.25,299.04,0.298,86,1
+37,Delhi NCR,Campus Drive,Donor,9,1,1,5,343.43,1695.29,0.339,114,1
+29,Other,Campus Drive,Volunteer,28,1,16,0,271.14,0.0,0.228,7,0
+37,Kanpur,Website,Volunteer,31,9,9,2,156.76,367.53,0.707,16,0
+35,Delhi NCR,Instagram,Donor,34,2,1,3,1160.48,4032.08,0.616,88,0
+37,Delhi NCR,Website,Donor+Volunteer,15,2,9,5,1019.31,4359.33,0.494,9,0
+35,Mumbai,Referral,Donor+Volunteer,25,3,14,3,756.66,2587.85,0.741,0,1
+41,Kanpur,Facebook,Volunteer,8,4,12,1,1741.2,2053.48,0.365,92,1
+41,Bengaluru,Referral,Donor+Volunteer,9,2,15,5,1131.64,5344.17,0.635,17,0
+38,Other,WhatsApp,Volunteer,32,1,9,0,190.68,0.0,0.853,24,1
+33,Delhi NCR,Campus Drive,Donor+Volunteer,17,2,7,2,681.53,1515.23,0.424,26,0
+39,Mumbai,Website,Volunteer,35,1,15,0,1259.56,0.0,0.421,84,1
+39,Other,Website,Volunteer,19,0,15,0,686.52,0.0,0.642,18,1
